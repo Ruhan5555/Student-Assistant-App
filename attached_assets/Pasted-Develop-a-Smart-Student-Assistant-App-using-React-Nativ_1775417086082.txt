@@ -1,0 +1,84 @@
+Develop a Smart Student Assistant App using React Native that helps students manage study
+tasks while also checking weather and traffic conditions of their area.
+The application must work as one connected system, not separate mini apps.
+1. CRUD Operations — Study Tasks (AsyncStorage)
+Create a Study Task Manager.
+Each task must contain:
+Field Description
+id Unique ID
+title Task title
+subject Subject/Course
+priority High / Medium / Low
+dueDate Deadline
+locationAre
+a
+
+Area name (e.g., Gulshan, DHA,
+Nazimabad)
+Required Operations
+ Add Task
+ View Tasks
+ Edit Task
+ Delete Task
+ Store data using AsyncStorage
+ Data must persist after restart
+2. Dynamic List (FlatList)
+Display tasks using FlatList.
+Requirements:
+ Show title, subject, priority
+ Auto update when data changes
+ Proper keyExtractor
+ Empty list message: “No Study Tasks”
+3. API Integration — Weather Data
+
+Fetch weather details based on the users area.
+Students may use any public weather API such as:
+ OpenWeather API
+ WeatherAPI
+ Any free REST weather service
+Must Display:
+ Temperature
+ Weather condition (Cloudy, Rainy, Sunny)
+ City/Area name
+Correlation Rule:
+When user selects or opens a task:
+�� App shows current weather of that users area.
+Example:
+user: Ali Fatmi
+Area: DHA
+→ Weather shown for DHA
+4. API Integration — Traffic Information
+Fetch or simulate traffic data using:
+ Public traffic API (if available), OR
+ Mock API / JSON server
+Display:
+ Traffic level (Low / Medium / Heavy)
+ Estimated travel condition
+Correlation:
+Traffic info must appear on Task Details Screen to help student decide travel/study planning.
+Example:
+Heavy Traffic → Show warning message
+
+5. Global State Management (Context API / Redux)
+Global state must manage:
+ Selected Area
+ Weather data
+ Traffic status
+ Total task count
+Global data must be accessed on at least two screens.
+6. Navigation &amp; Advanced Components
+Minimum screens required:
+1. Task List Screen
+2. Add/Edit Task Screen (Modal)
+3. Task Details Screen (Weather + Traffic)
+Must include:
+ Stack Navigation
+ Modal for add/edit
+ Alert before delete
+ Picker for priority selection
+7. Device Feature (Expo API)
+Integrate Camera feature:
+ Capture image related to task (notes/place)
+ Store image locally
+ Show image in task details
+Permission handling required.
